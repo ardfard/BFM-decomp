@@ -1,0 +1,4 @@
+build/
+generated/
+saves/
+screenshot_*.ppm
